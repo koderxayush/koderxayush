@@ -5,6 +5,10 @@ A beginner web developer learning and building in public.
 - I’m currently working on building consistency in coding
 - I’m currently learning HTML, CSS & JavaScript
 
+## 📫 Reach Me
+- X (Twitter): @koderxayush
+- Email: work.ayushmishraa@gmail.com
+
 <!--
 **koderxayush/koderxayush** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
